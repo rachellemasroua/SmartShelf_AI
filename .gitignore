@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project: big files and sensitive data
+data/
+videos/
+*.pt
+*.pth
+*.zip
