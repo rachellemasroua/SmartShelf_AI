@@ -1,1 +1,1 @@
-# customer_traffic_analytics
+# SmartShelf_AI
